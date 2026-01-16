@@ -28,7 +28,7 @@ const handleUpdate = (e) => {
             setUpdataData(singleUser[0]);
         }
 
-    }, [])
+    }, [id, users])
 
 
 

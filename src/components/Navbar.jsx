@@ -11,7 +11,7 @@ const Navbar = () => {
     useEffect(() => {
         dispatch(searchUser(searchData))
 
-    }, [searchData])
+    }, [searchData, dispatch])
 
     return (
         <>
