@@ -6,7 +6,7 @@ import { updateUser } from '../feature/userDetailSlice';
 const Update = () => {
     const { id } = useParams();
     const [updateData, setUpdataData] = useState()
-    const { users, loading } = useSelector((state) => state.app);
+    const { users } = useSelector((state) => state.app);
      const dispatch = useDispatch();
      const neviget = useNavigate()
 

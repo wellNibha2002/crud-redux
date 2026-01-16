@@ -1,5 +1,4 @@
 import { createSlice, createAsyncThunk } from '@reduxjs/toolkit';
-import { data } from 'react-router-dom';
 
 //create action
 export const createUser = createAsyncThunk("createUser", async (data, { rejectWithValue }) => {

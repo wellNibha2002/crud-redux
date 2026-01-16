@@ -11,7 +11,7 @@ const Read = () => {
     const [radioData, setradioData] = useState('');
 
     const dispatch = useDispatch(false);
-    const { users, loading, searchData, deletedata } = useSelector((state) => state.app)
+    const { users, loading, searchData } = useSelector((state) => state.app)
 
     const handledelete = (id) => {
         dispatch(deleteUser(id))
